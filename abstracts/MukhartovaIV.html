@@ -1,0 +1,84 @@
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <link rel="stylesheet" href="../assets/abstracts.css">
+    </head>
+    <body lang="EN-US" style='word-wrap:break-word'>
+        <div class="WordSection1">
+            <p class="MsoNormal" align="center" style='margin-bottom:0cm;text-align:center;
+line-height:normal'><b><span lang="EN" style='font-family:"Times New Roman",serif'>A
+PHYSICALLY BASED INVERSE ALGORITHM FOR ESTIMATING GREENHOUSE GAS FLUXES OVER AN
+INHOMOGENEOUS UNDERLYING SURFACE </span></b></p>
+            <p class="MsoNormal" align="center" style='margin-bottom:0cm;text-align:center;
+line-height:normal'><b><span style='font-family:"Times New Roman",serif'>Mukhartova
+I.V.<sup>1*</sup>, Olchev A.V.<sup>1,2</sup>, Obaev E.S.<sup>1</sup>, Iliasov
+D.V.<sup>2</sup>, Kerimov I.A.<sup>3</sup></span></b></p>
+            <p class="MsoNormal" align="center" style='margin-bottom:0cm;text-align:center;
+line-height:normal'><sup><span style='font-size:11.0pt;font-family:"Times New Roman",serif'>1</span></sup><span style='font-size:11.0pt;font-family:"Times New Roman",serif'> Lomonosov Moscow
+State University, Moscow, Russia</span></p>
+            <p class="MsoNormal" align="center" style='margin-bottom:0cm;text-align:center;
+line-height:normal'><sup><span style='font-size:11.0pt;font-family:"Times New Roman",serif'>2</span></sup><span style='font-size:11.0pt;font-family:"Times New Roman",serif'> Yugra State
+University, Khanty-Mansiysk, Russia</span></p>
+            <p class="MsoNormal" align="center" style='margin-bottom:0cm;text-align:center;
+line-height:normal'><sup><span style='font-size:11.0pt;font-family:"Times New Roman",serif'>3</span></sup><span style='font-size:11.0pt;font-family:"Times New Roman",serif'> Grozny State Oil
+Technical University, Grozny, Russia;</span></p>
+            <p class="MsoNormal" align="center" style='margin-bottom:0cm;text-align:center;
+line-height:normal'><sup><span style='font-size:11.0pt;font-family:"Times New Roman",serif'>*</span></sup><span lang="DE" style='font-size:11.0pt;font-family:"Times New Roman",serif'>Email: </span><span lang="RU"><a href="mailto:mukhartovajv@gmail.com"><span lang="DE" style='font-size:
+11.0pt;font-family:"Times New Roman",serif;color:#0563C1'>mukhartovajv@gmail.com</span></a></span></p>
+            <p class="MsoNormal" style='margin-bottom:0cm;text-align:justify;line-height:
+normal'><span style='font-size:11.0pt;font-family:"Times New Roman",serif'>Key </span><span lang="EN" style='font-size:11.0pt;font-family:"Times New Roman",serif'>words</span><span style='font-size:11.0pt;font-family:"Times New Roman",serif'>: </span><span lang="EN" style='font-size:11.0pt;font-family:"Times New Roman",serif'>greenhouse</span><span style='font-size:11.0pt;font-family:"Times New Roman",serif'> gas fluxes,
+inverse problem, UAV measurements </span></p>
+            <p class="MsoNormal" style='margin-bottom:0cm;text-align:justify;line-height:
+normal'><span style='font-family:"Times New Roman",serif'>Inverse algorithms
+for estimating greenhouse gas (GHG) fluxes between the Earth’s surface and the
+atmosphere utilize remote sensing data and various direct models of greenhouse
+gas transport. The inverse algorithm we are developing belongs to the microscale
+model class and is designed to estimate GHG fluxes over areas ranging from a
+few to several tens of kilometers in extent. These areas are characterized by
+complex terrain and mosaic vegetation. Our algorithm uses data on surface
+structure (topography, vegetation density, and height), wind speed, and GHG
+concentration at a certain height above the surface to obtain the spatial
+distribution of GHG fluxes. This data can be obtained from unmanned aerial
+vehicles equipped with a LiDAR, a gas analyzer, and an anemometer. The RANS
+model (Mukhartova, 2023) is employed to solve the direct problem of calculating
+wind speed fields, turbulence coefficient, and GHG concentration. The GHG
+concentration distribution matrix from point sources (Pytiev, 2012) located at
+grid nodes at the level at which the flux is estimated is calculated using the
+forward problem. </span><span lang="EN" style='font-family:"Times New Roman",serif'>Then,
+based on the measured concentration field, the flux is calculated from a system
+of linear equations with the found response matrix using a regularization
+algorithm. </span><span style='font-family:"Times New Roman",serif'>The
+algorithm was tested at various locations within the Mukhrino International
+Field Station (Khanty-Mansiysk Autonomous Okrug, Russia; 60°53'20'' N,
+68°42'10'' E), using data on terrain, three-dimensional vegetation cover
+structure, soil greenhouse gas fluxes, and a range of meteorological
+parameters. The accuracy of the model was verified by comparing the measured
+and modelled values of wind velocity components, turbulent kinetic energy
+(TKE), and carbon dioxide fluxes for three measurement towers of different
+heights. In the second stage, the inverse problem was investigated for various
+grid spacings in the concentration field. A 'measured' field with varying CO₂
+concentration spacing was generated using the full direct problem,
+incorporating instrumental error into the obtained values. </span><span lang="EN" style='font-family:"Times New Roman",serif'>As a result, a fairly good
+agreement was obtained between the retrieved vertical CO<sub>2</sub> flux field
+and the target flux.</span></p>
+            <p class="MsoNormal" style='margin-bottom:0cm;text-align:justify;line-height:
+normal'><i><span lang="EN" style='font-size:11.0pt;font-family:"Times New Roman",serif'>Acknowledgments</span></i><i><span style='font-size:11.0pt;font-family:"Times New Roman",serif'>: The study was
+supported by the state assignment of the Grozny State Oil Technical University
+(Project Reg. No. FZNU-2024-0002).</span></i></p>
+            <p class="MsoNormal" style='margin-bottom:0cm;text-align:justify;line-height:
+normal'><span style='font-family:"Times New Roman",serif'>References: </span></p>
+            <p class="MsoNormal" style='margin-bottom:0cm;text-align:justify;line-height:
+normal'><span style='font-family:"Times New Roman",serif'>Mukhartova, I.;
+Kurbatova, J.; Tarasov, D.; Gibadullin, R.; Sogachev, A.; Olchev, A. Modeling
+Tool for Estimating Carbon Dioxide Fluxes over a Non-Uniform Boreal Peatland.
+Atmosphere 2023, 14, 625. </span><span lang="RU"><a href="https://doi.org/10.3390/atmos14040625"><span lang="EN-US" style='font-family:
+"Times New Roman",serif;color:#0563C1'>https://doi.org/10.3390/atmos14040625</span></a></span><span style='font-family:"Times New Roman",serif'> </span></p>
+            <p class="MsoNormal" style='margin-bottom:0cm;text-align:justify;line-height:
+normal'><span style='font-family:"Times New Roman",serif'>Pytiev, Yu. P. Metody
+matematicheskogo modelirovaniya izmeritel'no-vychislitel'nyh sistem (Methods of
+mathematical modeling of computer-aided measuring systems), Moscow: Fizmatlit,
+2012. 427 p. (in Russian) </span></p>
+            <span style='font-size:12.0pt;line-height:115%;font-family:"Times New Roman",serif'><br clear="all" style='page-break-before:always'> </span>
+        </div>
+    </body>
+</html>

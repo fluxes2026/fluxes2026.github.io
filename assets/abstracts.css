@@ -1,0 +1,39 @@
+/* Styles used by the Word-exported abstract pages. */
+p.MsoNormal, li.MsoNormal, div.MsoNormal {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 8pt;
+    margin-left: 0;
+    line-height: 115%;
+    font-size: 12pt;
+    font-family: Aptos, sans-serif;
+}
+
+p.MsoNoSpacing, li.MsoNoSpacing, div.MsoNoSpacing {
+    margin: 0;
+    font-size: 12pt;
+    font-family: Aptos, sans-serif;
+}
+
+a:link {
+    color: #467886;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #96607D;
+    text-decoration: underline;
+}
+
+@page WordSection1 {
+    size: 595.3pt 841.9pt;
+    margin: 2cm;
+}
+
+div.WordSection1 {
+    page: WordSection1;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
